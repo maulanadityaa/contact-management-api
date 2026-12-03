@@ -19,7 +19,7 @@ export class ErrorFilter implements ExceptionFilter {
     } else if (exception instanceof ZodError) {
       response.status(400).json({
         statusCode: 400,
-        errors: exception.errors,
+        errors: exception.issues,
       });
     } else {
       response.status(500).json({

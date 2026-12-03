@@ -3,7 +3,7 @@ import { ZodType } from 'zod';
 
 @Injectable()
 export class ValidationService {
-  validate<T>(zodType: ZodType<T>, data: T): T {
-    return zodType.parse(data);
+  validate<T>(zodType: ZodType, data: unknown): T {
+    return zodType.parse(data) as T;
   }
 }
