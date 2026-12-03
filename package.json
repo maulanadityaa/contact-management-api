@@ -83,5 +83,14 @@
     ],
     "coverageDirectory": "../coverage",
     "testEnvironment": "node"
+  },
+  "overrides": {
+    "multer": "^2.5.0",
+    "tar": "^8.0.0",
+    "tmp": "^0.2.6",
+    "webpack": "^5.104.1",
+    "form-data": "^4.0.4",
+    "brace-expansion": "^2.0.2",
+    "html-minifier": "^4.0.0"
   }
 }
